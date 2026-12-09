@@ -1,0 +1,79 @@
+
+body {
+font-family: 'Arial', sans-serif;
+margin: 0;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+background-image: url(../images/fondo_login.jpg);
+background-size: cover;
+background-position: center;
+}
+
+.registro-container {
+background-color: rgba(100, 100, 100, 0.4);
+padding: 100px;
+border-radius: 8px;
+box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+text-align: center;
+margin-bottom: 20px;
+color: white;
+}
+
+form {
+display: flex;
+flex-direction: column;
+}
+
+.input-group {
+margin-bottom: 15px;
+}
+
+label {
+display: block;
+margin-bottom: 5px;
+color: white;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+width: 100%;
+padding: 10px;
+border: 1px solid white;
+border-radius: 5px;
+}
+
+button {
+background-color: #4CAF50;
+color: white;
+padding: 10px;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+transition: background-color 0.3s;
+}
+
+button:hover {
+background-color: #45a049;
+}
+
+p {
+text-align: center;
+color: white;
+margin-top: 20px;
+font-weight: bold;
+}
+
+a {
+color: #3498db;
+text-decoration: none;
+}
+
+a:hover {
+text-decoration: underline;
+}

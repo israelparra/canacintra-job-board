@@ -1,0 +1,711 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@300&family=Playfair+Display:wght@700&family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+
+}
+
+
+
+
+.color h1 {
+  font-family: 'Oswald', sans-serif;
+  padding-top: 150px;
+  text-align: center;
+  color: white;
+}
+
+
+
+
+.division {
+  border: 2px solid #001F60;
+  width: 200px;
+  margin: 0 auto;
+  margin-bottom: 20px;
+
+}
+
+.color {
+  background: linear-gradient(to right, #001F60, #D4251C, #001F60);
+  overflow-x: hidden;
+
+}
+
+#btnVolver {
+  background-color: #001F60;
+  color: #fff;
+  font-family: 'Oswald', sans-serif;
+  white-space: nowrap;
+  /* Evita que el texto se divida en varias lÃƒÂ­neas */
+  overflow: hidden;
+  /* Oculta el texto que excede el ancho mÃƒÂ¡ximo */
+  text-overflow: ellipsis;
+  /* Agrega puntos suspensivos (...) al final del texto cortado */
+  max-width: 200px;
+  /* Establece el ancho mÃƒÂ¡ximo que desees */
+  /* Otros estilos que desees aplicar */
+}
+
+
+
+
+
+/* Additional styles as needed */
+#vacantesContainer2 {
+
+
+  /* Initial position */
+  transition: margin-top 0.5s ease;
+  /* Smooth transition effect */
+}
+
+#vacantesContainer {
+  margin-top: 45px;
+  width: 600px;
+  margin-right: auto;
+  margin-bottom: 0;
+  /* O ajusta segÃºn tus necesidades */
+  position: relative;
+  left: 7vh;
+}
+
+
+
+
+
+ 
+ 
+ 
+  
+#sugerencias {
+  border: 1px solid #D4251C;
+  padding: 10px;
+  background-color: white;
+  box-shadow: 5px 5px 5px rgba(104, 93, 93, 0.341);
+  width: 400px;
+   /* Haz que ocupe todo el ancho en dispositivos mÃƒÂ¡s pequeÃƒÂ±os */
+  border-radius: 7px;
+}
+
+
+ 
+
+.vacante,
+.vacante-seleccionada {
+  padding: 10px;
+  margin: 10px;
+   background-color: white;
+   font-family: 'Oswald', sans-serif;
+   font-family: 'Playfair Display', serif;
+   font-family: 'Poppins', sans-serif;
+  border: 1px solid #D4251C;
+  box-shadow: 5px 5px 5px rgba(104, 93, 93, 0.341);
+  border-radius: 7px;
+}
+
+.vacante {
+  width: 550px;
+  transition: transform 0.3s ease; /* Añade una transición para suavizar el cambio de tamaño */
+
+}
+
+
+
+
+.vacante-seleccionada {
+  position: absolute;
+  z-index: 1;
+  top: 350px;
+
+  /* Asegura que estÃƒÆ’Ã‚Â© por encima de otros elementos si es necesario */
+  width: 600px;
+  left: 48%;
+}
+
+/* Estilos especÃƒÂ­ficos para el tÃƒÂ­tulo */
+.vacante h2 {
+  font-size: 1.5rem;
+  font-weight: bold;
+
+  margin-bottom: 5px;
+}
+
+.vacante-seleccionada h2 {
+  font-size: 1.5rem;
+  font-weight: bold;
+
+  margin-bottom: 5px;
+}
+
+/* Estilos especÃƒÂ­ficos para la descripciÃƒÂ³n */
+.vacante p {
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+/* Agrega mÃƒÂ¡s estilos segÃƒÂºn tus necesidades para otros detalles de la vacante */
+
+
+
+
+
+
+.div-a-centrar {
+  text-align: center;
+  /* Centra el contenido horizontalmente */
+
+}
+
+.div-a-centrar form {
+  text-align: center;
+  /* Center the form horizontally within the container */
+}
+
+
+
+
+
+#sugerencias {
+  margin-left: 7vh;
+  /* Add a 20px top margin to move it down */
+}
+
+
+
+
+
+
+button.custom-button {
+  background-color: #001F60;
+  color: #fff;
+  font-family: 'Oswald', sans-serif;
+  font-family: 'Playfair Display', serif;
+  font-family: 'Poppins', sans-serif;
+
+}
+
+button.custom-button3 {
+  background-color: #001F60;
+  color: #fff;
+
+  white-space: nowrap;
+  /* Evita que el texto se divida en varias lÃƒÂ­neas */
+  overflow: hidden;
+  /* Oculta el texto que excede el ancho mÃƒÂ¡ximo */
+  text-overflow: ellipsis;
+  /* Agrega puntos suspensivos (...) al final del texto cortado */
+  max-width: 150px;
+  /* Establece el ancho mÃƒÂ¡ximo que desees */
+  font-size: 16px
+}
+
+button.custom-button2 {
+  background-color: #D4251C;
+  margin-left: 10px;
+  /* Cambia el color de fondo al que desees */
+  color: #fff;
+  /* Cambia el color del texto si es necesario */
+  /* Agrega mÃƒÂ¡s estilos personalizados si lo deseas */
+}
+
+
+.herramientas h4 {
+  text-align: center;
+  font-weight: bold;
+}
+
+/* Ocultar el botÃƒÂ³n "x" en el campo de bÃƒÂºsqueda */
+#palabraClave::-webkit-search-cancel-button {
+  display: none;
+
+}
+
+.container-fluid {
+  max-width: 500px;
+  text-align: center;
+
+
+  /* Puedes ajustar el porcentaje segÃƒÂºn tus necesidades */
+}
+
+
+
+
+
+#categoriaOptions {
+  position: absolute;
+  right: 40%;
+  margin-top: -58px;
+  padding: 10px;
+  /* Ajusta el relleno segÃƒÂºn sea necesario */
+  z-index: 1;
+  /* Asegura que estÃƒÂ© encima de otros elementos, si es necesario */
+  display: none;
+  /* Para ocultarlo inicialmente */
+
+}
+
+
+
+#salarioOptions {
+  position: absolute;
+  left: 48%;
+  margin-top: -5px;
+  z-index: 1;
+
+
+}
+
+.button-container {
+  display: flex;
+  justify-content: center;
+
+
+}
+
+.form-select {
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.4),
+    -2px -2px 5px rgba(0, 0, 0, 0.1);
+}
+
+
+
+
+h2 {
+  font-size: 40px;
+  line-height: 1;
+  color: #000000;
+  margin-bottom: 25px;
+}
+
+#sugerencias p {
+  font-size: 17px;
+  color: #ff0000;
+  margin-bottom: 35px;
+}
+
+#vacantesContainer p {
+  font-size: 17px;
+  color: #000000;
+  margin-bottom: 35px;
+}
+
+.vacante-seleccionada p {
+  font-size: 17px;
+  color: #000000;
+  margin-bottom: 35px;
+}
+
+.btn-danger {
+  position: absolute;
+  margin-left: -50px;
+  margin-top: -38px;
+}
+
+
+.footer {
+  background-color: #f2f2f2;
+  padding: 10px 0;
+  text-align: center;
+  margin-top: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.footer hr {
+  border: 2px solid #001F60;
+  width: 100%;
+    margin-top: 200px;
+
+}
+
+/* .centered {
+    margin-bottom: 10px;
+} */
+
+
+
+.centered img {
+  max-width: 6%;
+  height: auto;
+  padding-bottom: 10px;
+}
+
+.centered p {
+  color: black;
+}
+
+.centered-text {
+  font-size: 12px;
+  white-space: nowrap;
+  text-align: center;
+  display: inline-block;
+  /* Cambiamos a inline-block para centrar horizontalmente */
+}
+
+.social-media img {
+  max-width: 20px;
+  height: auto;
+  /* margin: 3px; */
+}
+
+
+@media (max-width: 768px) {
+  .vacante-seleccionada {
+    margin-left: -93%;
+    width: 70%;
+
+
+  }
+
+  .vacante {
+    width: 94%;
+  }
+
+  #vacantesContainer p {
+    font-size: 1.2rem;
+
+  }
+
+  .vacante h2 {
+    font-size: 1.5rem;
+
+  }
+
+  #vacantesContainer2 p {
+    font-size: 0.8rem;
+
+  }
+
+  .vacante-seleccionada h2 {
+    font-size: 1.4rem;
+
+  }
+
+  #vacantesContainer {
+    width: 310px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 2px;
+  }
+
+
+  #categoriaOptions {
+    font-size: 10px;
+    z-index: 1;
+
+  }
+
+  #salarioOptions {
+    font-size: 10px;
+    margin-left: -40px;
+
+    z-index: 1;
+
+  }
+
+  button.custom-button3 {
+    font-size: 9px;
+
+    /* Establece el ancho mÃƒÂ¡ximo que desees */
+  }
+
+
+  #sugerencias {
+    text-align: center;
+    margin: auto;
+    width: 50%;
+    /* Haz que ocupe todo el ancho en dispositivos mÃƒÂ¡s pequeÃƒÂ±os */
+  }
+
+  .btn-danger {
+    margin-left: -30px;
+    margin-top: -25px;
+    width: 20px;
+    text-align: center;
+  }
+
+  button.custom-button3 {
+    max-width: 100px;
+    font-size: 20px;
+
+    /* Establece el ancho mÃƒÂ¡ximo que desees */
+  }
+
+}
+
+
+@media (max-width: 991px) {
+  .vacante-seleccionada {
+    margin-left: -32%;
+    width: 70%;
+
+  }
+
+  .vacante-seleccionada h2 {
+    font-size: 1.3rem;
+
+  }
+
+  #vacantesContainer2 p {
+    font-size: 1rem;
+
+  }
+
+  #salarioOptions {
+    font-size: 12px;
+
+  }
+
+  #categoriaOptions {
+    font-size: 11px;
+
+  }
+
+  .footer {
+    height: 200px;
+  }
+
+  button.custom-button3 {
+    font-size: 12px;
+    max-width: 100px;
+
+    /* Establece el ancho mÃƒÂ¡ximo que desees */
+  }
+
+  #sugerencias {
+    text-align: center;
+    margin: auto;
+    width: 50%;
+    /* Haz que ocupe todo el ancho en dispositivos mÃƒÂ¡s pequeÃƒÂ±os */
+  }
+
+  .btn-danger {
+    margin-left: -30px;
+    margin-top: -25px;
+    max-width: 20px;
+    text-align: center;
+  }
+
+}
+
+
+/* Estilo para el modal */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+/* Estilo para el contenido del modal */
+.modal-content {
+  display: block;
+  margin: 0 auto;
+  max-width: 40%;
+  max-height: 100%;
+}
+
+/* Estilo para el botÃƒÂ³n de cierre del modal (cruz) */
+.close {
+  position: absolute;
+  text-align: center;
+  font-size: 60px !important;
+  cursor: pointer;
+  color: white;
+  z-index: 1;
+
+  /* Mover a la esquina superior derecha */
+  top: 100px;
+  right: 0;
+}
+
+
+
+
+
+
+
+
+.vacante:hover {
+  transform: scale(1.05); /* Ajusta el valor según tu preferencia */
+  transition: transform 0.3s ease; /* Ajusta la duración y la función de temporización */
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+
+}
+
+/* Agrega esta regla para volver al estado normal con una transición */
+.vacante:not(:hover) {
+  transform: scale(1);
+}
+
+
+
+
+
+#pagination.hidden {
+  display: none;
+}
+
+#pagination.visible {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 10px 0;
+}
+
+
+
+
+
+
+/* Estilos para la paginaciÃƒÂ³n */
+#pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 10px 0;
+}
+
+#prevButton,
+#nextButton {
+  padding: 10px 20px;
+  margin: 0 5px;
+  background-color: #001F60;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+  -webkit-transition: background-color 0.3s, transform 0.2s;
+  -moz-transition: background-color 0.3s, transform 0.2s;
+  -ms-transition: background-color 0.3s, transform 0.2s;
+  -o-transition: background-color 0.3s, transform 0.2s;
+}
+
+#prevButton:hover,
+#nextButton:hover {
+  background-color: #2980b9;
+  transform: scale(1.1);
+  /* Efecto de escala al pasar el ratÃƒÂ³n */
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+#pageNumbers {
+  color: white;
+  background-color: #D4251C;
+  font-weight: bold;
+  padding: 10px 20px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.barra {
+  cursor: pointer;
+  display: none;
+}
+
+
+
+header {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 5%;
+  height: 100px;
+  background-color: #D4251C;
+  z-index: 100;
+  font-family: 'Oswald', sans-serif;
+  font-family: 'Playfair Display', serif;
+  font-family: 'Poppins', sans-serif;
+}
+
+.logo {
+  height: 50px;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#menu {
+  display: none;
+}
+
+.menu-icono {
+  width: 25px;
+}
+
+label {
+  cursor: pointer;
+  display: none;
+}
+
+.item a {
+  margin: 0 0;
+  margin-top: 15px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  color: white;
+  text-decoration: none;
+}
+
+.item a:hover {
+  color: #001F60;
+
+}
+
+@media(max-width:991px) {
+  .menu {
+    padding: 30px;
+    margin: 0;
+  }
+
+  label {
+    display: initial;
+  }
+
+  .menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: #001F60;
+    display: none;
+  }
+
+  .item {
+    margin: 0 0 20px 0;
+    width: 100%;
+  }
+
+  .btn {
+    width: 100px;
+  }
+
+  #menu:checked~.menu {
+    display: initial;
+  }
+}

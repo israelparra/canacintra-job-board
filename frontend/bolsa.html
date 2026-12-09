@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/bolsa.css">
+
+
+
+
+</head>
+
+<body>
+
+    <header id="Header">
+
+        <img src="images/LOGO CANACINTRA OBREGON.png" class="logo" alt="">
+    
+        <input type="checkbox" id="menu"/> 
+        <label for="menu">
+            <img src="images/menu.png" class="menu-icono">
+        </label>
+        <ul class="menu">
+
+          </ul>
+    </header>
+    
+
+
+    <div class="color">
+        
+        <h1>BOLSA DE TRABAJO</h1>
+        <hr class="division">
+        <form id="vacanteForm">
+
+            <div class="contenedor">
+                <div class="div-a-centrar">
+
+
+                    <nav class="navbar bg-body-tertiary">
+                        <div class="container-fluid">
+                            <form class="d-flex" role="search">
+                                <input class="form-control me-2" type="text" aria-label="Search" id="palabraClave"
+                                    name="palabraClave" required>
+                                <button class="btn custom-button3" type="button" onclick="aplicarFiltros()">Buscar
+                                    Vacantes</button>
+                                <button class="btn custom-button3" type="button"
+                                    onclick="mostrarSalarios2()">Salario</button>
+                                <button class="btn custom-button3" type="button"
+                                    onclick="mostrarCategorias2()">Categoria</button>
+                            </form>
+                            <button type="button" class="btn btn-danger" onclick="limpiarPalabraClave()">X</button>
+
+                        </div>
+
+                    </nav>
+
+
+                    <!-- Botones para la búsqueda por palabra clave -->
+
+
+
+
+
+
+                    <!-- Botones para el filtro de salario -->
+
+                    <div class="containerSalarios">
+                        <div id="salarioOptions" style="display: none; width: 100px;">
+                            <div class="container-inner" style="width: 100px; ">
+                                <select class="form-select" aria-label="Default select example" id="salario"
+                                    name="salario">
+                                    <option style="display:none;"></option> <!-- Opción oculta -->
+                                    <option value="10000-20000">10000-20000</option>
+                                    <option value="20000-30000">20000-30000</option>
+                                    <option value="30000-40000">30000-40000</option>
+                                    <option value="40000-50000">40000-50000</option>
+                                    <option value="50000-60000">50000-60000</option>
+                                    <option value="60000-70000">60000-70000</option>
+                                </select>
+                                <div class="button-container">
+                                    <button class="btn custom-button2" type="button"
+                                        onclick="limpiarSalario()">X</button>
+                                    <button class="btn custom-button" type="button"
+                                        onclick="aplicarSalario()">Aplicar</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+
+                    <!-- Botones para el filtro de categoría -->
+                    <div class="containerCategorias">
+                        <div id="categoriaOptions" style="display: none; width: 100px;">
+                            <div class="container-inner" style="width: 100px; margin-top: 45px;">
+                                <select class="form-select" aria-label="Default select example" id="categoria"
+                                    name="categoria">
+
+                                    <option style="display:none;"></option> <!-- Opción oculta -->
+
+                                    <!-- Agrega más opciones de categoría según sea necesario -->
+                                </select>
+                                <div class="button-container">
+
+
+                                    <button class="btn custom-button2" type="button"
+                                        onclick="limpiarCategoria()">X</button>
+
+                                    <button class="btn custom-button" type="button"
+                                        onclick="aplicarCategoria()">Aplicar</button>
+
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </form>
+
+
+
+        <div id="vacantesContainer">
+            
+            <!-- Las tarjetas de las vacantes normales se agregarán aquí -->
+        </div>
+
+        <div id="vacantesContainer2">
+ 
+
+            <!-- Las tarjetas de las vacantes seleccionadas se agregarán aquí -->
+        </div>
+
+
+
+
+        <!-- Modal para mostrar la imagen de la vacante -->
+        <div id="myModal" class="modal">
+            <span class="close" id="closeModal">&times;</span>
+            <img class="modal-content" id="modalImage">
+        </div>
+
+
+
+     
+
+
+
+
+        <div id="sugerencias" style="display: none;">
+             <p>No hay empleos que coincidan con tu búsqueda</p>
+            <ul>
+                <li>Utilizar palabras comunes o sinónimos</li>
+                <li>Evitar el uso de muchos filtros</li>
+                <li>Revisar la ortografía</li>
+                <li>Realizar una nueva búsqueda</li>
+            </ul>
+        </div>
+
+        <div id="pagination">
+            <button id="prevButton">Anterior</button>
+            <div id="pageNumbers">1 / 1</div>
+            <button id="nextButton">Siguiente</button>
+        </div>
+
+
+        <footer >
+            
+            <div class="footer">
+                <div class="centered">
+                    <img src="images/logo-canacintra.png" alt="Imagen central">
+                    <p>Blvd. Circunvalación y C. Tornos esq. S/N Parque Industrial de Cd. Obregón, Cajeme.</p>
+                    <p>xvo&IPC ©</p>
+
+                </div>
+                <div class="social-media">
+                    <img src="images/instagram.png" alt="Red social 1">
+                    <img src="images/x.png" alt="Red social 2">
+                    <img src="images/facebook.png" alt="Red social 3">
+                </div>
+            </div>
+        </footer>
+
+
+
+    </div>
+
+
+
+
+
+
+
+    <script src="js/bolsa.js"></script>
+
+
+
+
+</body>
+
+</html>

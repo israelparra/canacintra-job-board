@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/solicitud.css">
+</head>
+<body>
+    
+
+  <header id="Header">
+
+    <img src="images/LOGO CANACINTRA OBREGON.png" class="logo" alt="">
+
+    <input type="checkbox" id="menu"/> 
+    <label for="menu" class="barra">
+        <img src="images/menu.png" class="menu-icono">
+    </label>
+    <ul class="menu">
+
+      </ul>
+</header>
+
+
+
+
+
+
+
+
+    <div class="content">
+      <div class="titulo">
+        <h1>¡SOLICITA TU VACANTE!</h1>
+        <hr>
+      </div>
+        <div class="reservacion-form">
+          <h2>REGISTRA TUS DATOS</h2>
+          <form id="mi-formulario">
+
+
+            <input type="hidden" name="id_vacante" id="id_vacante" value="">
+
+  
+            <p>
+              <label for="titulo">Nombre:</label>
+              <input type="text" id="nombre" name="nombre" required>
+            </p>
+
+            <p>
+              <label   for="edad">Edad:</label>
+              <input type="number" id="edad" name="edad" required>
+            </p>
+    
+            <p>
+              <label for="telefono">Telefono:</label>
+              <input type="text" id="telefono" name="telefono" required></input>
+            </p>
+
+
+<p>
+  <label for="sexo">Sexo:</label>
+  <span class="sex-radio">
+    <input type="radio" id="sexoHombre" name="sexo" value="h" class="sex-input">
+    <label for="sexoHombre" class="sex-label">Hombre</label>
+
+    <input type="radio" id="sexoMujer" name="sexo" value="m" class="sex-input">
+    <label for="sexoMujer" class="sex-label">Mujer</label>
+  </span>
+</p>
+
+
+
+
+
+
+            <p>
+              <label for="nivelEstudios">Nivel de estudios:</label>
+              <input type="text" id="nivelEstudios" name="nivelEstudios" required>
+            </p>
+            <p>
+              <label for="correo">Correo:</label>
+              <input type="email" id="correo" name="correo" required>
+            </p>
+            <p>
+              <label for="linkedin">Linkedin:</label>
+              <input type="text" id="linkedin" name="linkedin" required>
+            </p>
+            <p>
+              <label for="facebook">Facebook:</label>
+              <input type="text" id="facebook" name="facebook" required>
+            </p>
+ 
+    
+    
+    
+            <p class="block">
+              <button type="button" onclick="guardarSolicitud()">Enviar solicitud</button>
+            </p>
+    
+    
+          </form>
+        </div>
+    
+    
+      </div>
+
+      <a href="bolsa.html">
+        <button class="btn-custom">IR a la bolsa</button>
+      </a>
+
+      <footer class="footer">
+        <hr>
+        <div class="footer-content container">
+            <div class="centered">
+                <img src="images/logo-canacintra.png" alt="Imagen central">
+                <p>Blvd. Circunvalación y C. Tornos esq. S/N Parque Industrial de Cd. Obregón, Cajeme.</p>
+            </div>
+            <div class="social-media">
+                <img src="images/instagram.png" alt="Red social 1">
+                <img src="images/x.png" alt="Red social 2">
+                <img src="images/facebook.png" alt="Red social 3">
+            </div>
+        </div>
+      </footer>
+
+
+
+<script src="js/solicitud.js"></script>
+
+
+</body>
+</html>

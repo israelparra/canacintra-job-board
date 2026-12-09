@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/solicitudes.css">
+    <title>Document</title>
+</head>
+<body>
+
+
+
+    <header id="Header">
+
+        <img src="images/LOGO CANACINTRA OBREGON.png" class="logo" alt="">
+    
+        <input type="checkbox" id="menu"/> 
+        <label for="menu">
+            <img src="images/menu.png" class="menu-icono">
+        </label>
+        <ul class="menu">
+            <li class="item"><a href="index.html">Inicio</a></li>
+            <li class="item"><a href="bolsa.html">Bolsa de trabajo</a></li>
+            <li class="item"><a href="contacto.html">Contacto</a></li> 
+            <li class="item"><a href="admin.html">Admin</a></li>
+          </ul>
+    </header>
+    
+
+    <main>
+
+
+        <div class="titulo">
+            <h1>SOLICITUDES DE LA VACANTE</h1>
+            <hr>
+        </div>
+
+
+        <div class="container table-responsive">
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Edad</th>
+                        <th>Teléfono</th>
+                        <th>Sexo</th>
+                        <th>Correo</th>
+                        <th>Nivel de Estudios</th>
+                        <th>Facebook</th>
+                        <th>LinkedIn</th>
+                        <!-- Agrega más encabezados según tus necesidades -->
+                    </tr>
+                </thead>
+                <tbody id="tabla-solicitudes">
+                    <!-- Las filas de solicitudes se generarán dinámicamente desde JavaScript -->
+                </tbody>
+            </table>
+        </div>
+
+    </main>
+
+
+    
+    <!-- Agrega esto dentro del cuerpo de tu archivo admin.html, antes de la tabla -->
+<div class="pagination">
+    <button class="btn btn-custom2" id="prevPage">Anterior</button>
+    <div id="pageNumbers" class="page-numbers"></div>
+    <button class="btn btn-custom2" id="nextPage">Siguiente</button>
+  </div>
+
+
+
+  <a href="admin.html">
+    <button class="btn-custom3">IR a Panel de control</button>
+  </a>
+
+
+
+    <footer class="footer">
+        <hr>
+        <div class="footer-content">
+            <div class="centered">
+                <img src="images/logo-canacintra.png" alt="Imagen central">
+                <p>Blvd. Circunvalación y C. Tornos esq. S/N Parque Industrial de Cd. Obregón, Cajeme.</p>
+            </div>
+            <div class="social-media">
+                <img src="images/instagram.png" alt="Red social 1">
+                <img src="images/x.png" alt="Red social 2">
+                <img src="images/facebook.png" alt="Red social 3">
+            </div>
+        </div>
+      </footer>
+
+
+    <script src="js/solicitudes.js"></script>
+</body>
+</html>

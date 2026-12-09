@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulario de Vacante</title>
+  <link rel="stylesheet" href="css/formulario.css">
+</head>
+
+<body>
+
+
+
+  <header id="Header">
+
+    <img src="images/LOGO CANACINTRA OBREGON.png" class="logo" alt="">
+
+    <input type="checkbox" id="menu" />
+    <label class="barra" for="menu">
+      <img src="images/menu.png" class="menu-icono">
+    </label>
+    <ul class="menu">
+      <li class="item"><a href="index.html">Inicio</a></li>
+      <li class="item"><a href="bolsa.html">Bolsa de trabajo</a></li>
+      <li class="item"><a href="contacto.html">Contacto</a></li>
+      <li class="item"><a href="admin.html">Admin</a></li>
+    </ul>
+
+  </header>
+
+
+
+
+
+  <div class="content">
+    <div class="reservacion-form">
+      <h2>¡ACTUALIZA UNA VACANTE!</h2>
+      <form id="mi-formulario" enctype="multipart/form-data">
+
+        <p>
+          <label for="titulo">Título:</label>
+          <input type="text" id="titulo" name="titulo" required>
+        </p>
+
+        <p>
+          <label for="descripcion">Descripción:</label>
+          <input type="text" id="descripcion" name="descripcion" required></input>
+        </p>
+
+
+        <p>
+          <label for="empresa">Empresa:</label>
+          <input type="text" id="empresa" name="empresa" required>
+        </p>
+
+        <p>
+          <label for="categoria">Categoría:</label>
+          <select id="categoria" name="categoria" required>
+            <option value="">Selecciona una categoría</option>
+            <option value="crear_categoria">Crear una categoría</option>
+          </select>
+          <input type="text" id="nuevaCategoria" name="nuevaCategoria" style="display: none;"><br><br>
+
+        </p>
+        <p>
+          <label for="ubicacion">Ubicación:</label>
+          <input type="text" id="ubicacion" name="ubicacion" required>
+        </p>
+        <p>
+          <label for="tipo">Tipo:</label>
+          <input type="text" id="tipo" name="tipo" required>
+        </p>
+        <p>
+          <label for="experiencia">Experiencia:</label>
+          <input type="text" id="experiencia" name="experiencia" required>
+        </p>
+        <p>
+          <label for="estudio">Estudio:</label>
+          <input type="text" id="estudio" name="estudio" required>
+        </p>
+        <p>
+          <label for="salario">Salario:</label>
+          <input type="number" id="salario" name="salario" required>
+        </p>
+
+        <p>
+          <label for="correo">Correo:</label>
+          <input type="email" id="correo" name="correo" required>
+        </p>
+        <p>
+          <label for="telefono">Teléfono:</label>
+          <input type="tel" id="telefono" name="telefono" required>
+        </p>
+        <p>
+          <label for="espacio_trabajo">Espacio de trabajo:</label>
+          <input type="text" id="espacio_trabajo" name="espacio_trabajo" required>
+        </p>
+
+        <p>
+          <label for="fecha_publicacion">Fecha de Publicación:</label>
+          <input type="date" id="fecha_publicacion" name="fecha_publicacion" required>
+        </p>
+
+        <p class="image-container"> <!-- Agrega una clase para contener la imagen -->
+          <label for="imagen2">Imagen de la Vacante:</label>
+          <!-- Vista previa de la imagen (opcional) -->
+          <img id="imagen-preview">
+        </p>
+
+        <p id="campoImagen" style="display: none;">
+          <label for="imagen">Imagen nueva de la Vacante:</label>
+          <input type="file" id="imagen" name="imagenn" accept="image/*" onchange="mostrarVistaPrevia()">
+          <!-- Vista previa de la imagen (opcional) -->
+
+        </p>
+
+
+        <p class="block">
+          <button type="button" onclick="mostrarCampoImagen()"><span></span>
+            Seleccionar imagen nueva
+          </button>
+        </p>
+
+
+
+        <p class="block">
+
+          <button type="button" class="confirm-button" id="confirmselection" onclick="actualizarVacante()"><span></span>
+            Actualizar vacante</button>
+        </p>
+
+
+
+
+      </form>
+    </div>
+
+
+  </div>
+
+
+  <a href="admin.html">
+    <button class="btn-custom">IR a Panel de control</button>
+  </a>
+
+
+
+
+  <footer class="footer">
+    <hr>
+    <div class="footer-content container">
+      <div class="centered">
+        <img src="images/logo-canacintra.png" alt="Imagen central">
+        <p>Blvd. Circunvalación y C. Tornos esq. S/N Parque Industrial de Cd. Obregón, Cajeme.</p>
+      </div>
+      <div class="social-media">
+        <img src="images/instagram.png" alt="Red social 1">
+        <img src="images/x.png" alt="Red social 2">
+        <img src="images/facebook.png" alt="Red social 3">
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="js/actualizar.js"></script>
+  <script>
+    function mostrarCampoImagen() {
+      var campoImagen = document.getElementById('campoImagen');
+      campoImagen.style.display = 'block';
+    }
+
+    function mostrarVistaPrevia() {
+      var inputImagen = document.getElementById('imagen');
+      var vistaPrevia = document.getElementById('imagen-preview');
+
+      if (inputImagen.files && inputImagen.files[0]) {
+        var reader = new FileReader();
+
+        reader.onload = function (e) {
+          vistaPrevia.src = e.target.result;
+          vistaPrevia.style.display = 'block';
+        };
+
+        reader.readAsDataURL(inputImagen.files[0]);
+      }
+    }
+
+
+  </script>
+
+</body>
+
+</html>

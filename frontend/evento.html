@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/evento.css">
+</head>
+<body>
+
+
+
+    <header>
+
+        <img src="images/LOGO CANACINTRA OBREGON.png" class="logo" alt="">
+    
+        <input type="checkbox" id="menu"/> 
+        <label for="menu">
+            <img src="images/menu.png" class="menu-icono">
+        </label>
+        <ul class="menu">
+            <li class="item"><a href="index.html">Inicio</a></li>
+            <li class="item"><a href="bolsa.html">Bolsa de trabajo</a></li>
+            <li class="item"><a href="contacto.html">Contacto</a></li> 
+            <li class="item"><a href="admin.html">Admin</a></li>
+          </ul>
+    </header>
+
+
+
+    <div class="container">
+        
+        
+
+        <form id="nuevo-evento-form" enctype="multipart/form-data">
+
+            <h1>Eventos</h1>
+
+            <label for="imagen">Imagen:</label>
+            <input type="file" id="imagen" name="file" accept="image/*" required>
+        
+            <label for="titulo">Título:</label>
+            <input type="text" id="titulo" name="titulo" required>
+        
+            <label for="descripcion">Descripción:</label>
+            <textarea id="descripcion" name="descripcion" required></textarea>
+        
+            <button type="button" onclick="agregarEvento()">Agregar Evento</button>
+        </form>
+
+        <!-- Agrega un contenedor para mostrar los eventos existentes -->
+        <div id="eventos-existentes" class="event-container">
+            <!-- Aquí se cargarán los eventos existentes -->
+        </div>
+
+        <!-- Formulario de edición oculto -->
+        <div id="formulario-edicion">
+            <h2>Editar Evento</h2>
+            <form id="editar-evento-form" enctype="multipart/form-data">
+                <input type="hidden" id="evento-id" name="id">
+                
+               <!-- Nuevo campo para la imagen -->
+        <label for="imagen-editar">Imagen Actual:</label>
+        <img id="imagen-editar-preview" src="" alt="Imagen Actual" style="max-width: 200px; margin-bottom: 10px;">
+
+        <label for="imagen-editar">Nueva Imagen:</label>
+        <input type="file" id="imagen-editar" name="file" accept="image/*">
+            
+                <!-- Parte para el objeto eventoActualizado -->
+                <label for="evento-actualizado-titulo">Nuevo Título:</label>
+                <input type="text" id="evento-actualizado-titulo" name="eventoActualizado.titulo" required>
+            
+                <label for="evento-actualizado-descripcion">Nueva Descripción:</label>
+                <textarea id="evento-actualizado-descripcion" name="eventoActualizado.descripcion" required></textarea>
+            
+                <!-- Botón de tipo 'submit' para enviar ambas partes -->
+                <button type="button" class="btn-2" onclick="guardarEdicion()">Guardar</button>
+                <button type="button" class="btn-delete" onclick="cancelarEdicion()">Cancelar</button>
+            </form>
+        </div>
+
+    </div>
+
+
+    
+    <footer class="footer">
+        <hr>
+        <div class="footer">
+            <div class="centered">
+                <img src="images/logo-canacintra.png" alt="Imagen central">
+                <p>Blvd. Circunvalación y C. Tornos esq. S/N Parque Industrial de Cd. Obregón, Cajeme.</p>
+            </div>
+            <div class="social-media">
+                <img src="images/instagram.png" alt="Red social 1">
+                <img src="images/x.png" alt="Red social 2">
+                <img src="images/facebook.png" alt="Red social 3">
+            </div>
+        </div>
+      </footer>
+
+    <script src="js/evento.js"></script>
+    <script>
+        // Llama a cargarEventos al cargar la página para mostrar los eventos existentes
+        document.addEventListener('DOMContentLoaded', function () {
+            cargarEventos();
+        });
+    </script>
+</body>
+</html>

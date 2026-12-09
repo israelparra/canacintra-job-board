@@ -1,0 +1,183 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@300&family=Playfair+Display:wght@700&family=Poppins:wght@400;500;600;700;800&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    font-family: 'Oswald', 'Playfair Display', 'Poppins', sans-serif;
+
+
+}   
+
+
+.container {
+    max-width: 1200px;
+    margin: 60px auto 0;
+    /* Add 60px top margin to push the container down */
+}
+
+
+.menu {
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #D4251C;
+}
+
+
+
+
+.menu .navbar ul li {
+    position: relative;
+    float: left;
+    
+}
+
+
+.menu .navbar ul li a {
+    font-size: 18px;
+    padding: 20px;
+    color: #FFFFFF;
+    display: block;
+    font-weight: 600;
+}
+
+.menu .navbar ul li a:hover {
+    color: #FFFFFF;
+}
+
+#menu {
+    display: none;
+
+}
+
+.menu-icono {
+    width: 25px;
+
+}
+
+.menu label {
+    cursor: pointer;
+    display: none;
+}
+
+
+
+span {
+    color: #D4251C;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.header .logo img {
+    width: 220px;
+    margin: 20px;
+    /* Puedes ajustar los márgenes según tus necesidades */
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+
+
+
+@media(max-width:768px) {
+    .menu {
+        padding: 20px;
+    }
+
+    .menu label {
+        display: initial;
+    }
+
+    .menu .navbar {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: #001F60;
+        display: none;
+    }
+
+    .menu .navbar ul li a:hover {
+        color: #001739;
+    }
+
+    .menu .navbar ul li {
+        width: 100%;
+    }
+
+    #menu:checked~.navbar {
+        display: block;
+        /* O el valor adecuado para mostrar la barra de navegación */
+    }
+
+    .header {
+        background-position: left;
+        min-height: 0vh;
+        padding: 60px 30px;
+    }
+
+    .header-txt {
+        width: 100%;
+        text-align: center;
+        padding: 0;
+    }
+
+    .header .logo img {
+        margin-top: 30px;
+    }
+
+    .menu-icono {
+        margin-top: 25px;
+      }
+
+
+}
+@media (max-width: 991px) {
+    .menu .navbar ul li a {
+        margin-top: 10px;
+        font-size: 14px;
+     }
+
+}
+@media only screen and (max-width: 320px) {
+
+    /* Estilos específicos para dispositivos con pantallas pequeñas, como el iPhone 5, iPhone 5s y iPhone SE */
+    .menu-icono {
+        width: 25px;
+        margin-left: -30px;
+    }
+
+
+
+
+}
