@@ -1,0 +1,2 @@
+# The static frontend is a thin client for the API; count the repository as a Java project.
+frontend/** linguist-vendored
